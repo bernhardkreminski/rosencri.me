@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T08:51:19.586Z",
-  "lastMailedOn": "2026-12-03",
+  "updatedAt": "2026-12-05T16:14:31.848Z",
+  "lastMailedOn": "2026-12-05",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2131,20 +2131,6 @@
       "author_name": "",
       "created_at": "2026-11-20T06:03:14.346Z"
     },
-    "746a1577-e490-4493-8161-12cf9087f990": {
-      "title": "15 Jahre nach der Selbstenttarnung des NSU",
-      "starts_at": "2026-12-10T18:00:00.000Z",
-      "ends_at": "",
-      "location": "Z linkes Zentrum, Samerstr 11, Rosenheim",
-      "description": "Vortrag von Robert Andreasch, organisiert in Zusammenarbeit mit der Rosa Luxemburg Stiftung Bayern und dem Kurt Eisner Verein.",
-      "url": "https://instagram.com/bibliothek_a",
-      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1791056399576-69e41cd8.jpg",
-      "tags": [],
-      "rrule": "",
-      "rdates": [],
-      "author_name": "",
-      "created_at": "2026-10-03T19:39:59.859Z"
-    },
     "21496de2-f8a3-48c7-b433-8e26061f785d": {
       "title": "LÄRA RELEASE SHOW + GRAZER GRANT + DRECKADENZ + HARTBRENNER",
       "starts_at": "2026-12-11T19:00:00.000Z",
@@ -2361,6 +2347,20 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-03T09:14:30.457Z"
+    },
+    "22c1d051-20ed-4af0-b6d7-f834ed51a2ce": {
+      "title": "15 Jahre nach der Selbstenttarnung des NSU",
+      "starts_at": "2026-12-19T18:00:00.000Z",
+      "ends_at": "",
+      "location": "Z linkes Zentrum, Samerstr 11, Rosenheim",
+      "description": "Vortrag von Robert Andreasch.",
+      "url": "https://instagram.com/bibliothek_a",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1796409707390-79fafcd8.jpg",
+      "tags": [],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-04T18:41:48.232Z"
     },
     "39d6994f-a592-4f77-ac16-03842350ec20": {
       "title": "Konzert mit Peter Coretto, Dankeschatz und 0101",
