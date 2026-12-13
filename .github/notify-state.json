@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:59:04.461Z",
-  "lastMailedOn": "2026-12-12",
+  "updatedAt": "2026-12-13T22:43:43.694Z",
+  "lastMailedOn": "2026-12-13",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2328,6 +2328,24 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-09T11:20:17.241Z"
+    },
+    "569e9e24-71c4-4719-9c2c-082672136948": {
+      "title": "Demo: Bürger*innen gegen Rechts",
+      "starts_at": "2026-12-17T17:00:00.000Z",
+      "ends_at": "",
+      "location": "Salingarten",
+      "description": "Wir sollen gelassen bleiben?!\nNicht, wenn die Regierung dieser\nEntwicklung den Weg ebnet!",
+      "url": "",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797164056021-073ebcab.jpg",
+      "tags": [
+        "demonstration",
+        "antifaschismus",
+        "bürger*innen gegen rechts"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-13T12:14:16.942Z"
     },
     "8abee446-283a-467a-b387-c9deeee6bc48": {
       "title": "KARAOKE",
