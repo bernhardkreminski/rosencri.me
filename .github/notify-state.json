@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T22:43:43.694Z",
-  "lastMailedOn": "2026-12-13",
+  "updatedAt": "2026-12-16T17:51:39.301Z",
+  "lastMailedOn": "2026-12-16",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2274,7 +2274,7 @@
       "created_at": "2026-11-03T09:15:33.142Z"
     },
     "db657333-6ac0-44c3-bee6-a1bc9d8336ff": {
-      "title": "SWING IN DER ASTA",
+      "title": "SWING DANCE / Bier 2,60€",
       "starts_at": "2026-12-15T18:00:00.000Z",
       "ends_at": "",
       "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
@@ -2474,6 +2474,26 @@
       "author_name": "",
       "created_at": "2026-11-26T15:22:31.108Z"
     },
+    "02da94b8-6a1e-405d-82f8-f08d1c4f720f": {
+      "title": "YALDA – Persische Wintersonnenwende",
+      "starts_at": "2026-12-21T17:30:00.000Z",
+      "ends_at": "",
+      "location": "Vetternwirtschaft, Oberaustraße 2, 83026 Rosenheim",
+      "description": "Feiert mit Donya – die längste Nacht des Jahres.\n\nDonya heißt auf Persisch Welt. Zum ersten Fest lädt Donya zusammen mit dem Verein für bodenständige Kultur e.V. ein: das persische Fest Yalda mit veganem persischem Essen und einem kurzen Einblick in persische Kunst und Kultur.\n\nFür die Speisen gibt es keine festen Preise – jede:r gibt, was sie oder er kann und möchte. Überschuss fließt zu 100 % in die Projekte von Moja kwa Moja e.V. Getränke zu den üblichen Vetternwirtschaft-Preisen.\n\nBeginn: 18:30 Uhr\nInstagram: @donya.feiert\nMehr: https://vfbk.net/",
+      "url": "https://vfbk.net/",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797248393689-8d2e0290.png",
+      "tags": [
+        "yalda",
+        "kultur",
+        "essen",
+        "vegan",
+        "vfbk"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:39:54.528Z"
+    },
     "f8035a22-3576-4467-97d9-1c7647ede5ad": {
       "title": "Offener Theaterkurs (ab 13 Jahre)",
       "starts_at": "2026-12-22T17:00:00.000Z",
@@ -2493,23 +2513,149 @@
       "author_name": "",
       "created_at": "2026-11-03T09:15:33.142Z"
     },
-    "b08492b8-043b-4361-b44b-87d2d44c3d2e": {
-      "title": "ASTA WEIHNACHTSWOCHE",
-      "starts_at": "2026-12-23T19:00:00.000Z",
-      "ends_at": "2026-12-26T22:59:00.000Z",
+    "401ff8a3-dca3-496e-87a3-83692ea59607": {
+      "title": "REGGAE NIGHT / Bier 2,60€",
+      "starts_at": "2026-12-22T18:00:00.000Z",
+      "ends_at": "",
       "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
-      "description": "Weihnachtswoche in der Asta-Kneipe:\n\nMi 23.12. · Ü30 Party\nDo 24.12. · Kneipenabend\nFr 25.12. · House Party\nSa 26.12. · Soli-Konzert\n\nBeginn jeweils ab 20:00 Uhr.\n\nMehr: https://astakneipe.de/veranstaltungen/asta-weihnachtswoche/",
-      "url": "https://astakneipe.de/veranstaltungen/asta-weihnachtswoche/",
+      "description": "Reggae Night in der Asta-Kneipe. Eintritt frei, Bier 2,60€.\n\nMehr: https://astakneipe.de/veranstaltungen/reggae-night-bier-260e/",
+      "url": "https://astakneipe.de/veranstaltungen/reggae-night-bier-260e/",
+      "image_url": "",
+      "tags": [
+        "reggae",
+        "party",
+        "asta",
+        "eintritt-frei"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:46.576Z"
+    },
+    "ba1b0bad-16e7-4713-9f5c-bf58d65eb141": {
+      "title": "Klimakollaps und soziale Kämpfe – Lesung zu Krieg und Klimakrise & Gespräch über Berufsverbote",
+      "starts_at": "2026-12-22T18:00:00.000Z",
+      "ends_at": "",
+      "location": "Linkes Zentrum in Selbstverwaltung, Samerstraße 11, Rosenheim",
+      "description": "Lesung und Gespräch mit Lisa Poettinger über Klimaschutz in einer ungerechten Welt.",
+      "url": "",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797338391293-9c24a8d0.jpg",
+      "tags": [
+        "lesung",
+        "soli"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-15T12:39:51.978Z"
+    },
+    "a2702625-1add-462f-a842-05009cf1fbe8": {
+      "title": "Ü30 Party",
+      "starts_at": "2026-12-23T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Wieder Ü30-Party in der Asta.\nAbendkasse: 6€\n\nMehr: https://astakneipe.de/veranstaltungen/ue30-party-2/",
+      "url": "https://astakneipe.de/veranstaltungen/ue30-party-2/",
       "image_url": "",
       "tags": [
         "party",
-        "weihnachten",
         "asta"
       ],
       "rrule": "",
       "rdates": [],
       "author_name": "",
-      "created_at": "2026-11-26T15:22:37.411Z"
+      "created_at": "2026-12-14T11:34:46.686Z"
+    },
+    "0c2de6c4-a377-484e-a147-103bab4f0207": {
+      "title": "Weihnachtlicher Kneipenabend",
+      "starts_at": "2026-12-24T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Weihnachtlicher Kneipenabend in der Asta. Eintritt frei.\n\nMehr: https://astakneipe.de/veranstaltungen/weihnachtlicher-kneipenabend/",
+      "url": "https://astakneipe.de/veranstaltungen/weihnachtlicher-kneipenabend/",
+      "image_url": "",
+      "tags": [
+        "kneipe",
+        "weihnachten",
+        "asta",
+        "eintritt-frei"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:46.786Z"
+    },
+    "1cff03ad-643d-47c9-8fc9-9f7f6ff55ea2": {
+      "title": "HOUSE PARTY in der ASTA – Nachtsession Vol.3",
+      "starts_at": "2026-12-25T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Nach dem Weihnachtsabend: House Party / Nachtsession Vol.3 in der Asta.\n\nMehr: https://astakneipe.de/veranstaltungen/house-party-in-der-asta-nachtsession-vol-3/",
+      "url": "https://astakneipe.de/veranstaltungen/house-party-in-der-asta-nachtsession-vol-3/",
+      "image_url": "",
+      "tags": [
+        "party",
+        "house",
+        "asta"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:46.921Z"
+    },
+    "560ef83b-68d2-405f-ae5b-6d6c245951e4": {
+      "title": "Weihnachts Soli-Konzert",
+      "starts_at": "2026-12-26T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Weihnachts Soli-Konzert in der Asta-Kneipe.\nAbendkasse: 17€\nTickets: https://tickets.astakneipe.de/asta/soliwei/\n\nMehr: https://astakneipe.de/veranstaltungen/%e2%9d%84%ef%b8%8f%f0%9f%92%9cweihnachts-soli-konzert%f0%9f%92%9c%e2%9d%84%ef%b8%8f/",
+      "url": "https://astakneipe.de/veranstaltungen/%e2%9d%84%ef%b8%8f%f0%9f%92%9cweihnachts-soli-konzert%f0%9f%92%9c%e2%9d%84%ef%b8%8f/",
+      "image_url": "",
+      "tags": [
+        "konzert",
+        "soli",
+        "asta"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:47.026Z"
+    },
+    "f0ae3e6b-28da-44ed-b2b1-58edb39ea605": {
+      "title": "SILVESTERPARTY",
+      "starts_at": "2026-12-31T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Silvesterparty in der Asta-Kneipe.\n\nMehr: https://astakneipe.de/veranstaltungen/silvesterparty/",
+      "url": "https://astakneipe.de/veranstaltungen/silvesterparty/",
+      "image_url": "",
+      "tags": [
+        "silvester",
+        "party",
+        "asta"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:47.225Z"
+    },
+    "bcfd55eb-9385-477f-8bee-aaa0830f0778": {
+      "title": "INDIE SLEAZE PARTY",
+      "starts_at": "2027-01-02T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Indie Sleaze Party in der Asta.\nAbendkasse: 3€\n\nMehr: https://astakneipe.de/veranstaltungen/indie-sleaze-party/",
+      "url": "https://astakneipe.de/veranstaltungen/indie-sleaze-party/",
+      "image_url": "",
+      "tags": [
+        "party",
+        "indie",
+        "asta"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:47.348Z"
     },
     "c4590e79-d662-45ea-bf5c-d604a3c664ae": {
       "title": "White Power - Europas Rechtsextreme",
@@ -2527,6 +2673,24 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-10-03T19:40:47.651Z"
+    },
+    "42daab7b-5764-4c1b-8d86-475348c69b30": {
+      "title": "PPH – Quirinello – Ino Yin – LIVE",
+      "starts_at": "2027-01-09T19:00:00.000Z",
+      "ends_at": "",
+      "location": "Asta-Kneipe, Hubertusstraße 1, 83022 Rosenheim",
+      "description": "Drei Acts: PPH, Quirinello und Ino Yin.\n\nPPH mit Band – Pop/Rap. Quirinello – Dream-Pop aus München. Ino Yin – Pop-Rap auf Deutsch und Französisch.\n\nEinlass: 20:00 Uhr · Vorverkauf: 12€\n\nMehr: https://astakneipe.de/veranstaltungen/pph-quirinello-ino-yin-live/",
+      "url": "https://astakneipe.de/veranstaltungen/pph-quirinello-ino-yin-live/",
+      "image_url": "",
+      "tags": [
+        "konzert",
+        "live-musik",
+        "asta"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-14T11:34:47.446Z"
     },
     "f4f9045c-20af-479a-b20c-9726c7608669": {
       "title": "MARS MUSHROOMS & MAD MOTHER – LIVE",
@@ -2582,6 +2746,27 @@
       "author_name": "",
       "created_at": "2026-11-03T09:14:30.457Z"
     },
+    "e941290a-ff3c-48c5-ade1-a6bcec67e272": {
+      "title": "Konzert mit Stabat Kater, Daisy Dreams und her tree",
+      "starts_at": "2027-01-22T18:00:00.000Z",
+      "ends_at": "",
+      "location": "Vetternwirtschaft, Oberaustraße 2, 83026 Rosenheim",
+      "description": "Abend zwischen Shoegaze, Post-Punk, Wave-Pop und experimentellen Klanglandschaften.\n\nStabat Kater (München) – deutschsprachiger Post-Punk und Shoegaze.\n\nDaisy Dreams (München) – Post-Punk mit Wave-Pop und Indie, energetisch live.\n\nher tree (München) – Experimental Indie-Pop: Naturgeräusche, Stimme und elektronische Klänge („Wood meets voice.“).\n\nEinlass: 19 Uhr\nMehr: https://vfbk.net/",
+      "url": "https://vfbk.net/",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797248047487-0565636c.png",
+      "tags": [
+        "konzert",
+        "indie",
+        "shoegaze",
+        "post-punk",
+        "vfbk",
+        "live-musik"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-11-16T15:19:57.905Z"
+    },
     "c6cbb48d-cb45-43e0-a35c-9aae2b2d17c7": {
       "title": "Stabat Kater",
       "starts_at": "2027-01-22T19:00:00.000Z",
@@ -2601,27 +2786,6 @@
       "author_name": "",
       "created_at": "2026-11-30T19:40:45.499Z"
     },
-    "e941290a-ff3c-48c5-ade1-a6bcec67e272": {
-      "title": "Konzert mit Stabat Kater und Daisy Dreams",
-      "starts_at": "2027-01-22T19:30:00.000Z",
-      "ends_at": "",
-      "location": "Vetternwirtschaft, Oberaustraße 2, 83026 Rosenheim",
-      "description": "Indie-Pop-, Shoegaze- und Post-Punk-Abend in der Vetternwirtschaft.\n\nStabat Kater (München) spielen deutschsprachigen Post-Punk und Shoegaze – düstere, warme Sounds zwischen Synth, Bass und verträumtem Gesang.\n\nDaisy Dreams (München) bewegen sich zwischen Wave-Pop und Indie: energetische Liveshows, poetische Texte und poppige Melancholie.\n\nEinlass: 19 Uhr\nBeginn: 20:30 Uhr",
-      "url": "https://vfbk.net/",
-      "image_url": "",
-      "tags": [
-        "konzert",
-        "indie",
-        "shoegaze",
-        "post-punk",
-        "vfbk",
-        "live-musik"
-      ],
-      "rrule": "",
-      "rdates": [],
-      "author_name": "",
-      "created_at": "2026-11-16T15:19:57.905Z"
-    },
     "ceb4d8b3-aa40-486f-8c35-a5175a48b1d0": {
       "title": "Antifa, ja klar!",
       "starts_at": "2027-01-23T10:00:00.000Z",
@@ -2635,20 +2799,6 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-16T19:37:27.692Z"
-    },
-    "52dcbb4e-2248-4158-a26d-0058e21ecae0": {
-      "title": "Antifa, ja klar!",
-      "starts_at": "2027-01-23T19:00:00.000Z",
-      "ends_at": "",
-      "location": "Z linkes Zentrum, Samerstr 11, Rosenheim",
-      "description": "Tagesseminar\n\nAnmeldung unter: https://bayern.rosalux.de/veranstaltung/es_detail/D9CO2/antifa-ja-klar",
-      "url": "",
-      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1791056465453-2fb871dd.jpg",
-      "tags": [],
-      "rrule": "",
-      "rdates": [],
-      "author_name": "",
-      "created_at": "2026-10-03T19:41:05.754Z"
     },
     "3856cdeb-e403-4740-8b50-5fd8eb609e53": {
       "title": "Aus Worten werden Taten",
@@ -2701,17 +2851,18 @@
       "created_at": "2026-11-03T08:41:46.797Z"
     },
     "a9743b68-ab11-43f7-b884-b2135e9fa936": {
-      "title": "Hardcore/Punk Konzert mit Flowers in Concrete",
+      "title": "Konzert mit Flowers in Concrete, Maleza und Piss-Test",
       "starts_at": "2027-02-20T18:00:00.000Z",
       "ends_at": "",
       "location": "Vetternwirtschaft, Oberaustraße 2, 83026 Rosenheim",
-      "description": "Hardcore-/Punk-Konzert in der Vetternwirtschaft.\n\nFlowers in Concrete aus Weiz (Steiermark) sind ein Hardcore-/Punk-Trio mit lokalem Legendenstatus: politisch, „hart aber warm“, seit den 90ern aktiv und nach langer Pause wieder auf der Bühne.\n\nEinlass: 19 Uhr",
+      "description": "Konzert mit Flowers in Concrete, Maleza und Piss-Test in der Vetternwirtschaft.\n\nFlowers in Concrete (HC-Punk / Weiz, AT) – seit 1993, „hart aber warm“, politischer Hardcore/Punk mit Klassikerstatus („Aufrecht“).\n\nMaleza (Punk / Sludge / Crust / Oberaudorf) – DIY-Duo mit Bass und Drums, Texte zu Krieg, Faschismus, Kolonialismus und Umweltzerstörung auf Spanisch und Deutsch.\n\nPiss-Test (Deutschpunk / Crust / München) – schnelles, lautes, politisches Trio; 2026 Album „Terrorphase“.\n\nEinlass: 19 Uhr\nMehr: https://vfbk.net/",
       "url": "https://vfbk.net/",
-      "image_url": "",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797248046585-336e313b.jpg",
       "tags": [
         "konzert",
         "hardcore",
         "punk",
+        "crust",
         "vfbk",
         "live-musik"
       ],
