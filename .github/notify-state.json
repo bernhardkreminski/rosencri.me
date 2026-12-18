@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:51:39.301Z",
-  "lastMailedOn": "2026-12-16",
+  "updatedAt": "2026-12-18T13:43:43.469Z",
+  "lastMailedOn": "2026-12-18",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2346,6 +2346,20 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-12-13T12:14:16.942Z"
+    },
+    "3dc057f8-1d68-46ef-bfa6-1cb54d2abbc2": {
+      "title": "WAS IST KAPITALISMUS? Vortag & Diskussion",
+      "starts_at": "2026-12-17T17:30:00.000Z",
+      "ends_at": "",
+      "location": "Salinstraße 5 - Die Linke Büro",
+      "description": "DISKUSSION & VORTRAG\nWAS IST KAPITALISMUS? \n\n18:30 Uhr",
+      "url": "",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1797521909047-e05da0fb.jpg",
+      "tags": [],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-17T15:38:29.760Z"
     },
     "8abee446-283a-467a-b387-c9deeee6bc48": {
       "title": "KARAOKE",
