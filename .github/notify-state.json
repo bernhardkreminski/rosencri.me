@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T13:43:43.469Z",
-  "lastMailedOn": "2026-12-18",
+  "updatedAt": "2026-12-24T14:44:10.172Z",
+  "lastMailedOn": "2026-12-24",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2781,6 +2781,26 @@
       "author_name": "",
       "created_at": "2026-11-16T15:19:57.905Z"
     },
+    "b7e0a8fa-6a8b-4e73-8425-6c3cc569534f": {
+      "title": "„Über die Welt verstreut“ – Kristina Vladykina",
+      "starts_at": "2027-01-22T18:30:00.000Z",
+      "ends_at": "",
+      "location": "Galerie im alten Feuerwehrgerätehaus, Irlachstraße 5, 83043 Bad Aibling",
+      "description": "Konzert der russischen Musikerin Kristina Vladykina im Rahmen der Max Mannheimer Kulturtage.\n\nSoloauftritt mit Gitarre. Selbst geschriebene, oft tiefgründige Texte zu Beziehungen, Sinn des Lebens, virtueller Realität und dem eigenen Platz in der Welt – beim Konzert kurz erläutert.\n\nBeginn: 19:30 Uhr\nEintritt frei – Spenden erbeten\nVeranstalter: Max Mannheimer Kulturtage e.V., Kunstverein Bad Aibling e.V.\nReinhören: https://www.youtube.com/watch?v=eaNkdl9oCDU\nMehr: https://max-mannheimer-kulturtage.de/ueber-die-welt-verstreut-konzert-der-russischen-musikerin-kristina-vladykina/",
+      "url": "https://max-mannheimer-kulturtage.de/ueber-die-welt-verstreut-konzert-der-russischen-musikerin-kristina-vladykina/",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798042781315-cb30fe12.jpg",
+      "tags": [
+        "konzert",
+        "singer-songwriter",
+        "bad-aibling",
+        "mannheimer-kulturtage",
+        "live-musik"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-23T16:19:41.761Z"
+    },
     "c6cbb48d-cb45-43e0-a35c-9aae2b2d17c7": {
       "title": "Stabat Kater",
       "starts_at": "2027-01-22T19:00:00.000Z",
@@ -2813,6 +2833,26 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-16T19:37:27.692Z"
+    },
+    "85924cb9-b12a-4207-8304-d3c05edfeb09": {
+      "title": "Good Vibrations – Livemusik-Fest",
+      "starts_at": "2027-01-23T19:00:00.000Z",
+      "ends_at": "2027-01-23T22:45:00.000Z",
+      "location": "Blackbox im Lokschuppen, Rathausstraße 26, 83022 Rosenheim",
+      "description": "Das Livemusik-Fest der Musikinitiative Rosenheim e.V.\n\nVier Acts aus Stadt und Landkreis Rosenheim, live in der Blackbox:\n\nOh Johnny – Rock ’n’ Roll, Beat ’n’ Roll im 50s-Style\nKlaus Kaufsnicht – Indie/Punk mit deutschen Texten\nbetty. – Indie/Folk-Pop, Soul mit Einflüssen aus Jazz und Hip-Hop\nOdd À Deux – Rap, Cross-Over mit Vocals und Drums\n\nEinlass: 19:00 Uhr\nBeginn: 20:00 Uhr\nEintritt: 8 €\nMehr: https://www.musikinitiative.com/",
+      "url": "https://www.musikinitiative.com/",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798042618339-da0f5d6e.png",
+      "tags": [
+        "konzert",
+        "festival",
+        "musikinitiative",
+        "blackbox",
+        "live-musik"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-23T16:16:59.074Z"
     },
     "3856cdeb-e403-4740-8b50-5fd8eb609e53": {
       "title": "Aus Worten werden Taten",
@@ -2884,6 +2924,26 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-16T15:19:58.068Z"
+    },
+    "96a9c048-5adb-403d-8df9-16a0f1662e2b": {
+      "title": "Konzert: Malva",
+      "starts_at": "2027-03-15T18:30:00.000Z",
+      "ends_at": "2027-03-15T20:30:00.000Z",
+      "location": "Stadtbibliothek Rosenheim, Am Salzstadel 15, 83022 Rosenheim",
+      "description": "Oberbayerische Literat(o)uren: Konzert mit Malva in der Stadtbibliothek.\n\nDie Münchner Sängerin bringt poetischen, bilingualen Chansonpop mit. Alben: „Das Grell in meinem Kopf“ (2022) und „A Soft Seduction Daily“ (2024), beide bei Trikont.\n\nEinlass: 19:00 Uhr\nBeginn: 19:30 Uhr\nEnde: 21:30 Uhr\nEintritt: 20 € / 17 € ermäßigt\nTickets: https://www.eventbrite.de/e/malva-tickets-2005282502947 oder TicketZentrum\nMehr: https://stadtbibliothek.rosenheim.de/veranstaltung/malva/\nQuelle: https://www.stadttipps-rosenheim.de/veranstaltungskalender/konzert/malva-oberbayerische-literat-o-uren-konzert",
+      "url": "https://www.stadttipps-rosenheim.de/veranstaltungskalender/konzert/malva-oberbayerische-literat-o-uren-konzert",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798042444387-c99921fb.jpg",
+      "tags": [
+        "konzert",
+        "chanson",
+        "literatur",
+        "stadtbibliothek",
+        "live-musik"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-23T16:14:05.129Z"
     }
   }
 }
