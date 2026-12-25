@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T14:44:10.172Z",
-  "lastMailedOn": "2026-12-24",
+  "updatedAt": "2026-12-25T14:37:46.429Z",
+  "lastMailedOn": "2026-12-25",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2617,6 +2617,22 @@
       "author_name": "",
       "created_at": "2026-12-14T11:34:46.921Z"
     },
+    "0ab91726-b99a-418b-8df1-1ec315b044ee": {
+      "title": "Jamaican X-mas Bash",
+      "starts_at": "2026-12-25T21:00:00.000Z",
+      "ends_at": "",
+      "location": "The Straight, Samerstr. 13, Rosenheim",
+      "description": "Feiert Weihnachten mit DancehallRecipe und einer Nacht voller Dancehall-Vibes!",
+      "url": "https://instagram.com/dancehallrecipe",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798191539683-1c461d67.jpg",
+      "tags": [
+        "party"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-25T09:38:59.788Z"
+    },
     "560ef83b-68d2-405f-ae5b-6d6c245951e4": {
       "title": "Weihnachts Soli-Konzert",
       "starts_at": "2026-12-26T19:00:00.000Z",
@@ -2924,6 +2940,25 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-11-16T15:19:58.068Z"
+    },
+    "5256e122-ddba-48ff-9950-9554c10adb1c": {
+      "title": "HC-Punk  Konzert mit  Maleza / Piss-Test",
+      "starts_at": "2027-02-20T19:00:00.000Z",
+      "ends_at": "",
+      "location": "vetternwirtschaft, oberaustr. 2 rosenheim",
+      "description": "Hardcore, Punk und Sludge mit bands wie Flowers in Concrete, Maleza, Deutsch-Punk / MUC und Piss-Test.",
+      "url": "http://vfbk.net",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798190731629-f53db9ba.jpg",
+      "tags": [
+        "konzert",
+        "punk",
+        "hc-punk",
+        "live-musik"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-25T09:25:31.963Z"
     },
     "96a9c048-5adb-403d-8df9-16a0f1662e2b": {
       "title": "Konzert: Malva",
