@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T14:37:46.429Z",
-  "lastMailedOn": "2026-12-25",
+  "updatedAt": "2026-12-27T14:19:58.631Z",
+  "lastMailedOn": "2026-12-27",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2650,6 +2650,20 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-12-14T11:34:47.026Z"
+    },
+    "e0715b58-208e-41b3-8e96-20a338fb7f5c": {
+      "title": "Spieleabend",
+      "starts_at": "2026-12-29T17:00:00.000Z",
+      "ends_at": "",
+      "location": "Vetternwirtschaft / Sprachcafé Rosenheim",
+      "description": "Spieleabend im Sprachcafé Rosenheim.",
+      "url": "https://instagram.com",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798305834989-738ab44d.jpg",
+      "tags": [],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-26T17:23:57.243Z"
     },
     "f0ae3e6b-28da-44ed-b2b1-58edb39ea605": {
       "title": "SILVESTERPARTY",
