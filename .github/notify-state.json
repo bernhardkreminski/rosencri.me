@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:19:58.631Z",
-  "lastMailedOn": "2026-12-27",
+  "updatedAt": "2026-12-31T15:10:12.706Z",
+  "lastMailedOn": "2026-12-31",
   "events": {
     "6bff7c14-7bc6-4bfb-96d6-6473f309cbdf": {
       "title": "Essbaum Viertel Sommerfest",
@@ -2682,6 +2682,23 @@
       "rdates": [],
       "author_name": "",
       "created_at": "2026-12-14T11:34:47.225Z"
+    },
+    "d3f9582a-e3ba-4728-a692-8b75585ce714": {
+      "title": "Pizza Socialista",
+      "starts_at": "2027-01-02T15:00:00.000Z",
+      "ends_at": "2027-01-02T19:00:00.000Z",
+      "location": "Salinstraße 5, Rosenheim",
+      "description": "Pizza für Alle, gratis und lecker. Veranstaltet von Die Linke Kreisverband Rosenheim.",
+      "url": "",
+      "image_url": "https://pyftcvikhuzleqxjsecn.supabase.co/storage/v1/object/public/posters/1798665233950-1ad81752.jpg",
+      "tags": [
+        "voku",
+        "soli"
+      ],
+      "rrule": "",
+      "rdates": [],
+      "author_name": "",
+      "created_at": "2026-12-30T21:13:56.132Z"
     },
     "bcfd55eb-9385-477f-8bee-aaa0830f0778": {
       "title": "INDIE SLEAZE PARTY",
